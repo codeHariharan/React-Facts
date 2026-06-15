@@ -1,0 +1,50 @@
+body{
+  margin:0px;
+  font-family:Inter;
+  background: #27292c;
+  color:  white;
+  box-sizing: border-box;
+  background-image: url("./assets/react.svg");
+  background-repeat:no-repeat;
+  background-position: 120% 7rem;
+  background-size: 500px;
+    
+   
+}
+
+h1{
+  margin-top: 30px;
+}
+ header{
+  background-color:rgba(0, 0, 0, 0.386);
+  padding: 20px;
+  width:100%;
+ }
+
+nav{
+  display:flex;
+  align-items:center;
+  
+}
+
+nav > img{
+  width: 40px;
+  
+}
+nav > span{
+  padding: 10px;
+  font-weight:600;
+  font-size: 30px;
+  color:aqua;
+}
+main{
+  margin: 30px;
+}
+
+main > ul > li{
+  padding: 10px;
+}
+main > ul li::marker{
+ color:aqua;
+  font-size: 1.5rem;
+}
